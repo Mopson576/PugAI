@@ -21,4 +21,4 @@
 
 ## Netlify
 
-Подключите репозиторий к Netlify и добавьте переменные `YANDEX_API_KEY`, `YANDEX_FOLDER_ID`, `APP_PASSWORD`. Затем сделайте новый деплой.
+Подключите репозиторий к Netlify и добавьте переменные `YANDEX_API_KEY`, `YANDEX_FOLDER_ID`, `APP_PASSWORD`. Затем сделайте новый деплой. 
